@@ -1,17 +1,9 @@
 import { useState, useEffect } from 'react';
 
 const CountdownTimer = () => {
+  // Fixed target date: 22 July 2026
   const getTargetDate = () => {
-    const today = new Date();
-    const currentYear = today.getFullYear();
-    let birthday = new Date(currentYear, 8, 4); // Month is 0-based → 8 = September
-
-    // if today's date is past Sept 4, set it for next year
-    if (today > birthday) {
-      birthday = new Date(currentYear + 1, 8, 4);
-    }
-
-    return birthday;
+    return new Date(2026, 6, 22); // Month is 0-based → 6 = July
   };
 
   const [targetDate] = useState<Date>(getTargetDate);
@@ -31,11 +23,16 @@ const CountdownTimer = () => {
         setTimeLeft({
           days: Math.floor(difference / (1000 * 60 * 60 * 24)),
           hours: Math.floor((difference / (1000 * 60 * 60)) % 24),
-          minutes: Math.floor((difference / 1000 / 60) % 60),
+          minutes: Math.floor((difference / (1000 * 60) % 60)),
           seconds: Math.floor((difference / 1000) % 60),
         });
       } else {
-        setTimeLeft({ days: 0, hours: 0, minutes: 0, seconds: 0 });
+        setTimeLeft({
+          days: 0,
+          hours: 0,
+          minutes: 0,
+          seconds: 0,
+        });
       }
     };
 
@@ -47,9 +44,6 @@ const CountdownTimer = () => {
 
   return (
     <div className="text-center mb-8">
-      {/* <h2 className="text-2xl font-bold mb-4 gradient-birthday bg-clip-text text-transparent">
-        🎂 Time Until September 4th! 🎂
-      </h2> */}
       <div className="grid grid-cols-4 gap-4 max-w-md mx-auto">
         {Object.entries(timeLeft).map(([unit, value]) => (
           <div

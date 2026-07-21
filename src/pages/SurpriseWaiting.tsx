@@ -1,8 +1,8 @@
 import { useNavigate } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-import leftDecor from "../img/img13.jpg"
-import rightDecor from "../img/img16.jpg"
+import leftDecor from "../img/img30.jpeg"
+import rightDecor from "../img/img40.jpeg"
 
 const SurpriseWaiting = () => {
   const navigate = useNavigate();
@@ -63,7 +63,7 @@ const SurpriseWaiting = () => {
               </div>
 
               <p className="text-lg text-muted-foreground">
-                Your Pappa has made something super special just for his princess! 👑💕
+                💖 Teri bestie ne tere liye dil se ek bahut hi special surprise tayyar kiya hai! 🎂✨ 👑💕
               </p>
             </div>
           </CardContent>
@@ -77,7 +77,7 @@ const SurpriseWaiting = () => {
         </Button>
 
         <div className="text-base font-semibold text-foreground/80">
-          <p>✨ Made with love by your Pappa ✨</p>
+          <p>✨ Made with love by your Bestie ✨</p>
         </div>
 
       </div>

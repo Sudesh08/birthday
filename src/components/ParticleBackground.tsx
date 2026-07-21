@@ -52,7 +52,7 @@ const ParticleBackground = () => {
       {/* Foreground content */}
       <div className="relative z-10 text-center space-y-8">
         <h1 className="text-4xl md:text-6xl font-extrabold text-yellow-300 drop-shadow-[0_0_20px_rgba(255,255,100,0.9)]">
-          🎂 Happy Birthday My Beti 🎂
+          🎂 Happy Birthday My Bestie 🎂
         </h1>
 
         <Button

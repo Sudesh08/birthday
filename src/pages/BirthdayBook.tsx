@@ -1,41 +1,41 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import DancingDots from "./GirlDancing";
-import midCircleImage from "../img/img3.jpg";
-import page1Left from "../img/img10.jpg";
-import page1Right from "../img/img22.jpg";
-import page2Right from "../img/img11.jpg";
-import page2Left from "../img/img25.jpg";
-import page3Left from "../img/img12.jpg";
-import page3Right from "../img/img27.jpg";
+import midCircleImage from "../img/img36.jpeg";
+import page1Left from "../img/img45.jpeg";
+import page1Right from "../img/img48.jpeg";
+import page2Right from "../img/img43.jpeg";
+import page2Left from "../img/img44.jpeg";
+import page3Left from "../img/img42.jpeg";
+import page3Right from "../img/img41.jpeg";
 
-import page5Right from "../img/img19.jpg";
-import page5Left from "../img/img20.jpg";
+import page5Right from "../img/img38.jpeg";
+import page5Left from "../img/img37.jpeg";
 
-import page6Right from "../img/img23.jpg";
-import page6Left from "../img/img15.jpg";
+import page6Right from "../img/img36.jpeg";
+import page6Left from "../img/img49.jpeg";
 
-import page7Right from "../img/img5.jpg";
-import page7Left from "../img/img8.jpg";
+import page7Right from "../img/img34.jpeg";
+import page7Left from "../img/img33.jpeg";
 
-import page8Right from "../img/img14.jpg";
-import page8Left from "../img/img4.jpg";
+import page8Right from "../img/img32.jpeg";
+import page8Left from "../img/img47.jpeg";
 
-import page4Right from "../img/img9.jpg";
-import page4Left from "../img/img28.jpg";
+import page4Right from "../img/img46.jpeg";
+import page4Left from "../img/img39.jpeg";
 
 const pages = [
   {
     left: page1Left,
     right: page1Right,
-    text: "🎉 Happy Birthday! Maahi 💖 , Wish you get all happiness in your life and just remember--",
+    text: "🎉 Happy Birthday! Preety 💖 , Wish you get all happiness in your life and just remember--",
   },
   { left: page2Left, right: page2Right, text: "✨ If no one supports you, I will !" },
   { left: page3Left, right: page3Right, text: "If no one proud of you, I will !" },
   { left: page4Left, right: page4Right, text: "If no one is there to listen you, I will !" },
   { left: page5Left, right: page5Right, text: "🎉 If no one understand you, I will !💖" },
   { left: page6Left, right: page6Right, text: "✨ If no one laugh with you, I will" },
-  { left: page7Left, right: page7Right, text: "Your dadda is always with you baccha" },
+  { left: page7Left, right: page7Right, text: "Your friend is always with you Preety" },
   { left: page8Left, right: page8Right, text: "Just be happy in your every part of your life." },
 ];
 
@@ -75,11 +75,13 @@ const BirthdayBook = () => {
             💖 Okk Thats it. 💖
           </h1>
           <p className="text-xl text-purple-800 text-center max-w-2xl">
-            I know this may not be perfect, but you already know how deeply 
-            I love you 💕
-            Sometimes I may not behave my best, and I know that’s not right — but that’s just me.
-            I don’t have enough time to write everything I feel it's already 11:23, because there are so many things I want to tell you. 
-            It’s now your responsibility to read my heart.
+            Happy Birthday Preety! ❤️🎉
+Sabse pehle late wish ke liye sorry. 😔
+Tu meri best friend hai, aur mujhe bahut khushi hai ki tu meri life ka hissa hai. Pichhle 15 saalon mein tune hamesha mere achhe aur bure dono waqt mein mera saath diya hai, aur uske liye main hamesha thankful rahunga.
+
+Hum shayad roz baat nahi karte, lekin jab bhi baat hoti hai, aisa lagta hai jaise kal hi baat hui thi. ❤️
+
+Bhagwan kare teri zindagi hamesha khushiyon, pyaar aur success se bhari rahe. Once again, Happy Birthday! Aur late wish ke liye dil se maaf kar dena. 🎂🥳💖
           </p>
           <motion.button
             onClick={() => setFinished(false)}
